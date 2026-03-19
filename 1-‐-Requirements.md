@@ -12,8 +12,16 @@ Books
 Books have a title, genera and if it is available. If someone is loaning the book right now the right information will be given to the user when the book may return on shelves or if the book is available. 
 Books will also have the blurb available to read when browsing. 
 
-staff will be able to add new books to the library, remove reserves off members who haven't picked up the book in 3 days.
-admis can help members login given they pass safety checks
+staff will be Liberians as well as administrators, 
+Liberians will be able to add new books to the library, remove reserves off members who haven't picked up the book in 3 days.
+Manage book records, including adding, updating, or removing books.
+Handle borrowing and reservation requests.
+
+administrators can help users login issues, given they pass security checks
+they can also set rules for fines and penalties for late books
+
+
+
 
 Non-Function Requirements
  
