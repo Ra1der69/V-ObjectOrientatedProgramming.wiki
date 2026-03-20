@@ -1,3 +1,10 @@
+Login Funcition
+
+IF IserID in UserDataBase - UserID (USERNAME, DOB, PASSWORD)
+return "ID matched, logging in"
+if else return "either EMAIL, DOB or PASSWORD incorrect. Try again"
+END IF
+
 Borrow book function 
 
 IF Book in DataBase Then 
