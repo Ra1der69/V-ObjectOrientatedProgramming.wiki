@@ -4,18 +4,20 @@ All members log in with their username, dob and password.
 
 Logins would be available for members as well as staff. 
 
-Members would be able to see what books they are loaning currently, or if any at all.
-Members can search what books are available or when they will be available if some omen else is currently lending. 
-Members will have a book limit of 5 at once and they can reserve a book for 3 days, if the book is not picked up it will be released back to the public to pick up for themselves.
+Members would be able to see what movies they are viewing.
+Members can search what movies are available or when they will be available.
+ 
+Members will have a movie limit of 8 seats max. 
 
-Books 
-Books have a title, genera and if it is available. If someone is loaning the book right now the right information will be given to the user when the book may return on shelves or if the book is available. 
-Books will also have the blurb available to read when browsing. 
+MOVIES
+Movies have a Title, Genera and a blurb. If someone is loaning the Movie right now the right the information will be given to the user via email and on movie description. 
 
-staff will be Liberians as well as administrators, 
-Liberians will be able to add new books to the library, remove reserves off members who haven't picked up the book in 3 days.
-Manage book records, including adding, updating, or removing books.
-Handle borrowing and reservation requests.
+admin will be able to help with lognin issues.
+ 
+managers will be able to add new movies to the library, remove reserved seats who haven't paid for the seats.
+
+Manage account records, including adding, updating, or removing account.
+
 
 administrators can help users login issues, given they pass security checks
 they can also set rules for fines and penalties for late books
@@ -32,11 +34,5 @@ how fast it runs.
 testing inputs to see errors.
 enter correct username and password and wrong DOB.
 testing letters instead of numbers in DOB input.
-members wont be able to add books.
-
-Member writes a title of a book and gets the author wrong it would show "no results", but the system should show results that match, so  
-it should show the author searched and title. Both results even if they dont match correctly and for spelling. 
-(example)  HARRY POTTER by J.R.TOLKEN. instead of nothing it should show both being 
-we have "HARRY POTTER" by .... 
-and "LORD OF THE RINGS" by J.R.TOLKEN 
+members wont be able to add movies.
 
