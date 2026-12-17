@@ -1,31 +1,27 @@
-Welcome to the V-ObjectOrientatedProgramming wiki!
+Welcome to the Mike Object Orientated Programming wiki!
 
 Case Study Overview 
 
-The Smart Library Management System (SLMS) is being designed to help City Library streamline its
-operations. This system will allow library members, librarians, and administrators to manage books,
-accounts, and other tasks efficiently
+This system will allow people book viewings to movies. members can login select movies and buy seats, managers can change movies, descriptions and genre of movies. they can manage the price of seats. Admin can change account details like fav movies, password + other details.
 
 System Overview
-The SLMS will provide the following key functionalities:
-1. Members:
-• Log in securely and view personal borrowing information.
-• Search for books by title or author and check their availability.
-• Borrow and return books (up to 5 books at a time).
-• Reserve books that are currently on loan.
-2. Librarians:
-• Manage book records, including adding, updating, or removing books.
-• Handle borrowing and reservation requests.
-• Generate simple reports, such as a list of overdue books.
-3. Administrators:
+
+The system will provide the following key functionalities:
+1. Members with login, fav movie, select movie, select seats, tick print out:
+• Log in .
+• search movie + check their availability.
+• view seats + time(up to 8 seats at a time).
+
+2. manager
+• Manage movie records, including adding, updating, or removing movie + changing discription.
+• Handle borrowing and movie requests.
+• Generate simple reports, such as a list of changing movies
+.
+3. Admin:
 • Manage member and librarian accounts.
-• Set library rules, such as borrowing limits and late return penalties.
-4. System Features
-• Book Status Tracking: Each book’s status will be updated automatically (e.g., "Available",
-"Borrowed", or "Reserved").
-• Notifications: Members will receive alerts for due dates, overdue books, or available
-reservations.
+• Set password/ban user
+4. System Features 
+• user name taken, new user,
 5. Constraints
-• Members can borrow up to 5 books at once.
-• Reservations expire after 3 days if not collected.
-• Actions like borrowing or reserving must be processed quickly
+• Members can select 8 seats max.
+
